@@ -1,0 +1,29 @@
+name: GlassTV publiceren
+on:
+  push:
+    branches: [main]
+    paths: ['release/**']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Controleer en publiceer beide varianten
+        working-directory: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          code=$(jq -er .code nl.glasstv.json)
+          [[ $code =~ ^[1-9][0-9]*$ ]]
+          for id in nl.glasstv nl.glasstv.parallel; do
+            test "$(jq -er .package "$id.json")" = "$id"
+            test "$(jq -er .code "$id.json")" = "$code"
+            test "$(sha256sum "$id.apk" | cut -d' ' -f1)" = "$(jq -er .sha256 "$id.json")"
+            "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --print-certs "$id.apk" | grep -Fx 'Signer #1 certificate SHA-256 digest: c18cf86438aaebf1db6b57f1bf11f852ff289d5380ea253098a2ae21713eed56'
+          done
+          gh release create "build-$code" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "GlassTV Build $code" --notes "GlassTV Test: nl.glasstv.parallel.apk · GlassTV: nl.glasstv.apk" nl.glasstv{,.parallel}.{apk,json}

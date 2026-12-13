@@ -31,4 +31,4 @@ jobs:
             test "$(sha256sum "$id.apk" | cut -d' ' -f1)" = "$(jq -er .sha256 "$id.json")"
             "$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs "$id.apk" | grep -Fx 'Signer #1 certificate SHA-256 digest: c18cf86438aaebf1db6b57f1bf11f852ff289d5380ea253098a2ae21713eed56'
           done
-          gh release create "build-$code" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "GlassTV Build $code" --notes "GlassTV Test: nl.glasstv.parallel.apk · GlassTV: nl.glasstv.apk" nl.glasstv{,.parallel}.{apk,json}
+          gh release create "build-$code" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "St-Em TV Build $code" --notes "St-Em TV (voorheen GlassTV Test): nl.glasstv.parallel.apk · St-Em TV (voorheen GlassTV): nl.glasstv.apk" nl.glasstv{,.parallel}.{apk,json}

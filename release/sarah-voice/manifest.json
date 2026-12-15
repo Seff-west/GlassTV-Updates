@@ -1,46 +1,50 @@
 {
   "schema": 1,
   "package": "nl.seff.sarahvoice",
-  "versionCode": 12,
-  "versionName": "0.9",
+  "versionCode": 13,
+  "versionName": "0.9.1",
   "size": 53274958,
-  "sha256": "101c4594b24801554feeebca6522221371c38471c43137dd4f261be0c416853a",
+  "sha256": "13384be0c068307ce81545acf30d5df96a5eb8812422efbf3d752aa8e9f2972f",
   "patches": {
     "3": {
       "baseSha256": "f3d78ad1d5435fa61810a6da1ee2f47838272838cf769d1ea4574880ad355cde",
-      "file": "from-3-to-12.svr.gz"
+      "file": "from-3-to-13.svr.gz"
     },
     "4": {
       "baseSha256": "921be4b1d019a03894ea55d7b6a6feebbf5928a1dfedc75a02f70db87df22efc",
-      "file": "from-4-to-12.svr.gz"
+      "file": "from-4-to-13.svr.gz"
     },
     "5": {
       "baseSha256": "039cba185992e726ea6f034dab7406162fa5ed7e8106759b54c6c353d7cb4524",
-      "file": "from-5-to-12.svr.gz"
+      "file": "from-5-to-13.svr.gz"
     },
     "6": {
       "baseSha256": "24089b35bef56d049cfabe356f49feabbdbf0498ba20d58e74bb5761d79d3210",
-      "file": "from-6-to-12.svr.gz"
+      "file": "from-6-to-13.svr.gz"
     },
     "7": {
       "baseSha256": "07fc469fd73e6a72dedc0cbd47cd387fa01d3d525ce497aa3152c2a3c9fea5d5",
-      "file": "from-7-to-12.svr.gz"
+      "file": "from-7-to-13.svr.gz"
     },
     "8": {
       "baseSha256": "21d8532ba5fa6916887d5037c38886594969ccee9cd7d28d7fced314ace57483",
-      "file": "from-8-to-12.svr.gz"
+      "file": "from-8-to-13.svr.gz"
     },
     "9": {
       "baseSha256": "d3c48b9e4fdc0ab6bfdac5955475122c1e29de17c1684017d086b003c17ba997",
-      "file": "from-9-to-12.svr.gz"
+      "file": "from-9-to-13.svr.gz"
     },
     "10": {
       "baseSha256": "67730010d030c6c0bc3c739ee571a6ec70109197e401eec2578a96f16c75e6e9",
-      "file": "from-10-to-12.svr.gz"
+      "file": "from-10-to-13.svr.gz"
     },
     "11": {
       "baseSha256": "0b768974131ca67fd97b0b374281d3353f924c27322f4b39983df52701a98a07",
-      "file": "from-11-to-12.svr.gz"
+      "file": "from-11-to-13.svr.gz"
+    },
+    "12": {
+      "baseSha256": "101c4594b24801554feeebca6522221371c38471c43137dd4f261be0c416853a",
+      "file": "from-12-to-13.svr.gz"
     }
   }
 }

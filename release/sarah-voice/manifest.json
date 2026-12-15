@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "package": "nl.seff.sarahvoice",
+  "versionCode": 4,
+  "versionName": "0.3.1",
+  "size": 53217614,
+  "sha256": "921be4b1d019a03894ea55d7b6a6feebbf5928a1dfedc75a02f70db87df22efc",
+  "patches": {
+    "3": {
+      "baseSha256": "f3d78ad1d5435fa61810a6da1ee2f47838272838cf769d1ea4574880ad355cde",
+      "file": "from-3-to-4.svr.gz"
+    }
+  }
+}
